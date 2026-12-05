@@ -1,0 +1,8 @@
+
+.entete {display: flex; justify-content: space-between; border: 1px solid grey;}
+.entete h1 {font-size: 1.8em;}
+.menu {width: 30rem; border: 1px solid grey; display: flex; justify-content: space-around; align-items: center;}
+.contenant {display: grid;   grid-template-columns: repeat(auto-fit, minmax(500px, 1fr)); gap: 0.8rem; margin: 0.4rem;}
+.plantbloc {border: 1px solid blue; min-width: 400px; display: flex; flex-wrap: wrap;}
+.plantbloc div {flex:1; border: 2px solid red;}
+.plantbloc img {width: 100%; height: auto;}

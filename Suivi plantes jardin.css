@@ -1,8 +1,82 @@
-body {background-color: rgb(253, 250, 241);}
-.entete {position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; border-radius: 0.8em; background-color: rgb(10, 98, 32); color: white; box-shadow: 0.2em 0.25em 0.5em rgb(67, 67, 67);}
-.entete h1 {font-size: 1.8em; margin: 0.4em 0.1em;}
-.menu {width: 30rem; border: 1px solid grey; margin: 0.3em 0.3em; display: flex; justify-content: space-around; align-items: center;}
-h2 {color: brown; text-shadow: 0.1rem 0.1rem grey;}
+/* ===== RESET & BASE ===== */
+* {padding: 0; box-sizing: border-box;}
+body {font-family: Arial, sans-serif; /*line-height: 1.6;*/}
+header {position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; border-radius: 1.3rem; background-color: rgb(10, 98, 32); color: white; box-shadow: 0.2em 0.25em 0.5em rgb(67, 67, 67); height: 3.2rem;}
+
+header h1 {margin: 0.6rem 0.5rem 0 4.8rem; font-size: 1.6rem;}
+header img {position: absolute; left: 0.8rem; top: 0.3rem; height: 2.7rem; width: auto;}
+header input {visibility: hidden;}
+
+.navbar {display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; position: relative;}
+
+/* ===== MENU HORIZONTAL (DESKTOP) ===== */
+.nav-menu {display: flex; list-style: none; margin: 0; }
+.nav-menu li {margin-left: 1.5rem;}
+.nav-menu a { color: white; text-decoration: none; transition: color 0.3s;}
+.nav-menu a:hover {color: #5ebd61;}
+
+/* ===== ICÔNE BURGER ===== */
+.burger-menu {    display: none; /* Masqué par défaut (affiché en mobile) */ cursor: pointer; padding: 0.5rem; z-index: 1000;}
+
+.bar {display: block; width: 25px; height: 3px; margin: 5px auto; background-color: white; transition: all 0.3s ease;}
+
+/* Animation de l'icône burger (croix) */
+.menu-toggle:checked ~ .burger-menu .bar:nth-child(1) {
+    transform: translateY(8px) rotate(45deg);
+}
+
+.menu-toggle:checked ~ .burger-menu .bar:nth-child(2) {
+    opacity: 0;
+}
+
+.menu-toggle:checked ~ .burger-menu .bar:nth-child(3) {
+    transform: translateY(-8px) rotate(-45deg);
+}
+
+/* ===== MENU MOBILE (DÉROULANT) ===== */
+@media screen and (max-width: 768px) {
+    /* Afficher l'icône burger en mobile */
+    .burger-menu {
+        display: block;
+    }
+
+    /* Positionnement du menu déroulant en situation mobile*/
+    #main-menu {
+        position: absolute;
+        top: 100%; /* Sous le header */
+        left: -3.2rem;
+        width: 7rem;                            /*  initial = 100% */
+        background-color: #204a21;
+        flex-direction: column;
+        /*padding: 0 0;                      /* initial 0.5rem  */
+        max-height: 0; /* Masqué par défaut */
+        overflow: hidden;
+        transition: max-height 0.3s ease-out; /* Animation fluide */
+    }
+
+    /* Afficher le menu quand le toggle est coché */
+    #menu-toggle:checked ~ #main-menu {
+        max-height: 500px; /* Valeur suffisante pour contenir le menu */
+    }
+
+    /* Style des éléments du menu en mobile */
+    #main-menu li {
+        margin: 0.5rem 0;
+        text-align: center;
+    }
+
+    #main-menu a {
+        display: block;
+        padding: 0.5rem;
+    }
+}
+
+
+/*.entete {position: sticky; top: 0; z-index: 10; display: flex; justify-content: space-between; border-radius: 0.8em; background-color: rgb(10, 98, 32); color: white; box-shadow: 0.2em 0.25em 0.5em rgb(67, 67, 67);} */
+/*.entete h1 {font-size: 1.8em; margin: 0.4em 0.1em;}
+nav {width: 30rem; border: 1px solid grey; margin: 0.3em 0.3em; display: flex; justify-content: space-around; align-items: center;}
+h2 {color: brown; text-shadow: 0.05em 0.05em grey;} */
+
 .contenant {display: grid;   grid-template-columns: repeat(auto-fit, minmax(500px, 1fr)); gap: 0.8rem; margin: 0.4rem;}
 .plantbloc {border: 1px solid blue; min-width: 400px; display: flex; flex-wrap: wrap;}
 .plantbloc div {flex:1;}

@@ -1,23 +1,39 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Plantes Jardin</title>
-  <link rel="stylesheet" href="./Suivi plantes jardin.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="noindex">
+    <title>Plantes Jardin</title>
+    <link rel="icon" type="image/x-icon" href="./Photos/emoplante.png">      <!-- favicon  -->
+    <link rel="stylesheet" href="./Suivi plantes jardin.css">
 </head>
 <body>
-  <entete class="entete">
-     <h1>Suivi des plantes du jardin</h1>
-     <menu class="menu">
-      <bouton1>Menu AA</bouton1>
-      <bouton2>Menu BB</bouton2>
-      <bouton3>Menu CC</bouton3>
-      <bouton4>Menu DD</bouton4>
-     </menu>
-     <div style="font-size: 2.5em; margin-right: 1rem; margin-top: 0.2rem;"> ⬆️ ⬇️ </div>
-  </entete>
-  <h2>Graminées</h2>
+    <header>
+        <h1>Suivi des plantes du jardin</h1>
+        <img src="./Photos/emoplante.png" alt="mini logo">
+        <nav class="navbar">
+            <!-- Checkbox masquée pour contrôler l'état du menu -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+
+            <!-- Icône burger (label cliquable) -->
+            <label for="menu-toggle" class="burger-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </label>
+
+            <!-- Menu principal (ciblé par ID) -->
+            <ul id="main-menu" class="nav-menu">
+                <li><a href="#ancre1">Graminées</a></li>
+                <li><a href="#ancre2">Autres plantes</a></li>
+                <li><a href="#ancre3">Liste alpha</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+  <h2 id="ancre1">Graminées</h2>
   <grille1 class="contenant">     <!-- Grille des graminées -->
     <!-- ----------------------------------------------------------------------- -->
     <div class="plantbloc">
@@ -187,16 +203,75 @@ H = 1,20 m, soleil, -29°, sol frais ou sec.</p>
       </div>
     </div>
     <!-- ----------------------------------------------------------------------- -->
-    
-    <div class="plantbloc"></div>
-    <div class="plantbloc"></div>
-    <div class="plantbloc"></div>
-    <div class="plantbloc"></div>
-    <div class="plantbloc"></div>
-    <div class="plantbloc"></div>
-    <div class="plantbloc"></div>
-  </grille>
-  
+
+  </grille1>     <!-- fin grille 1 (graminées)  -->
+
+  <!-- ##################################################################################### -->
+
+  <h2 id="ancre2">Autres plantes</h2>
+  <grille2 class="contenant">     <!-- Grille des autres plantes -->
+    <!-- ----------------------------------------------------------------------- -->
+    <div class="plantbloc">
+      <div class="caract">
+        <h3>Asplenium Trichomanes</h3>
+        <p></p>
+        <p>Sensibilités : </p>
+        <p>Emplacement :</p>
+      </div> 
+      <div><img src="./Photos/Asplenium-trichomanes.webp" alt="">
+      </div>
+    </div>
+    <!-- ----------------------------------------------------------------------- -->
+    <div class="plantbloc">
+      <div class="caract">
+        <h3>Delosperma Jewel of desert</h3>
+        <p></p>
+        <p>Sensibilités : </p>
+        <p>Emplacement :</p>
+      </div> 
+      <div><img src="./Photos/Delosperma-jewel-of-desert.jpg" alt="">
+      </div>
+    </div>
+    <!-- ----------------------------------------------------------------------- -->
+    <div class="plantbloc">
+      <div class="caract">
+        <h3>Ledebouria cooperi</h3>
+        <p></p>
+        <p>Sensibilités : </p>
+        <p>Emplacement :</p>
+      </div> 
+      <div><img src="./Photos/Ledebouria-cooperi.jpg" alt="">
+      </div>
+    </div>
+    <!-- ----------------------------------------------------------------------- -->
+    <div class="plantbloc">
+      <div class="caract">
+        <h3>Salvia farinacea,</h3>
+        <p></p>
+        <p>Sensibilités : </p>
+        <p>Emplacement :</p>
+      </div> 
+      <div><img src="./Photos/Salvia-farinacea.webp" alt="">
+      </div>
+    </div>
+    <!-- ----------------------------------------------------------------------- -->
+    <div class="plantbloc">
+      <div class="caract">
+        <h3>Trachelospermum jasminoïdes</h3>
+        <p></p>
+        <p>Sensibilités : </p>
+        <p>Emplacement :</p>
+      </div> 
+      <div><img src="./Photos/Trachelospermum-jasminoides.webp" alt="">
+      </div>
+    </div>
+    <!-- ----------------------------------------------------------------------- -->
+  </grille2>    <!-- fin grille 2 (autres plantes)  -->
+
+  <!-- ##################################################################################### -->
+
+  <h2 id="ancre3">Liste alpha</h2>
+    <p>Ici sera la liste des plantes en ordre alphabétique</p>
 
 <script src=""></script>
 </body>
